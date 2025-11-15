@@ -1,0 +1,24 @@
+<svg width="442" height="569" viewBox="0 0 442 569" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_d_187_129)">
+<path d="M395.457 101.723C404.384 214.273 408.783 275.657 410.923 368.961C407.853 405.205 402.012 420.867 378.791 434.348C285.357 479.68 220.168 514.576 143.691 547.357C111.463 551.16 98.9294 543.386 86.2956 523.748C60.3157 451.78 47.7228 370.676 23.1929 268.762C16.9201 228.995 22.0853 211.723 48.2018 190.564C145.468 126.911 287.337 38.6223 287.337 38.6223C287.337 38.6223 314.137 18.963 331.473 20.4875C352.014 24.5988 361.487 31.0809 373.907 45.2069C388.283 61.9152 392.964 74.3061 395.457 101.723Z" fill="url(#paint0_linear_187_129)"/>
+</g>
+<path d="M390.483 103.94C386.574 216.854 383.976 278.369 375.518 371.215C368.363 406.719 360.795 421.409 336.236 431.431C238.429 462.916 169.817 488.124 90.2518 509.606C57.8569 508.73 46.3077 499.212 36.0044 477.914C18.3985 402.79 15.1057 320.536 2.33368 215.921C0.621674 175.576 7.70312 159.19 36.0045 141.971C139.69 92.8683 290.406 25.765 290.406 25.765C290.406 25.765 319.215 10.1321 336.236 14.1444C356.142 21.1843 364.802 28.9793 375.518 44.7806C387.881 63.4249 391.119 76.3893 390.483 103.94Z" fill="#1E1E1E"/>
+<defs>
+<filter id="filter0_d_187_129" x="0.78125" y="0.403259" width="430.142" height="567.889" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="10"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.1 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_187_129"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_187_129" result="shape"/>
+</filter>
+<linearGradient id="paint0_linear_187_129" x1="433.71" y1="-281.938" x2="-201.398" y2="-192.163" gradientUnits="userSpaceOnUse">
+<stop offset="0.0792931" stop-color="#A2913E"/>
+<stop offset="0.268627" stop-color="#D7C590"/>
+<stop offset="0.611396" stop-color="#A2913E"/>
+<stop offset="1" stop-color="#D7C58F"/>
+</linearGradient>
+</defs>
+</svg>

@@ -1,3 +1,7 @@
+/* styles/globals.css */
+@import url('https://fonts.googleapis.com/css2?family=Marcellus+SC&family=Open+Sans:wght@300;400;500;600;700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -7,21 +11,76 @@
   --foreground: #171717;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
 body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Open Sans', sans-serif;
 }
 
-@layer utilities {
-  .text-balance {
-    text-wrap: balance;
+.font-lato {
+  font-family: 'Lato', sans-serif;
+}
+p.hotel-sardinero {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700; /* Bold */
+}
+
+.navbar {
+  background-image: url('/pcldproject/public/firspngbg.png');
+  background-size: cover;
+  background-position: center;
+}
+/* styles/globals.css */
+.text-gradient {
+  background: linear-gradient(90deg, #A2913E 8%, #D7C590 27%, #A2913E 61%, #D7C58F 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}/* Keyframes for continuous scrolling */
+
+
+.swiper-wrapper{
+  width: 30% !important;
+}
+
+/* Add this to your global CSS file or Tailwind config */
+/* .menu-item {
+  transition: border-bottom 0.1s ease;
+} */
+
+
+@keyframes scroll-horizontal {
+  0% {
+    transform: translateX(0); /* Starts at the normal position */
   }
+  100% {
+    transform: translateX(-50%); /* Moves all the way to the left */
+  }
+}
+
+/* Container that holds the images */
+.scroll-container {
+  display: flex;
+  animation: scroll-horizontal 20s linear infinite; /* Adjust the timing for speed */
+  width: 200%; /* Ensures that the container is wide enough to accommodate the duplicated images */
+}
+
+/* Hide overflowing content */
+.relative.overflow-hidden {
+  width: 100%;
+  overflow: hidden;
+}
+
+
+.scroll-container {
+  display: flex;
+  flex-direction: row;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+}
+
+.scroll-container::-webkit-scrollbar {
+  display: none; /* Hide the scrollbar for a cleaner look */
+}
+
+.scroll-container > div {
+  scroll-snap-align: center;
+  flex-shrink: 0; /* Prevents flex items from shrinking */
 }

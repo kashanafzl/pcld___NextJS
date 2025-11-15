@@ -8,10 +8,14 @@ const config: Config = {
   ],
   theme: {
     extend: {
-      colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+      fontFamily: {
+        sans: ['Open Sans', 'sans-serif'],
+        marcellus: ['Marcellus SC', 'serif'],
       },
+      backgroundImage: {
+        'subscribe-gradient': 'linear-gradient(90deg, #A2913E 8%, #D7C590 27%, #A2913E 61%, #D7C58F 100%)',
+      },
+      
     },
   },
   plugins: [],
